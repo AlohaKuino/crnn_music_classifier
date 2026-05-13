@@ -1,0 +1,8 @@
+torch
+torchaudio
+numpy
+mido
+pretty_midi
+librosa
+scikit-learn
+matplotlib

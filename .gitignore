@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# Data (too large for git)
+data/synthetic/
+data/processed/
+data/raw/
+
+# Trained models (too large for git)
+models/*.pth
+models/training_curves.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test MIDI files
+*.mid
+*.midi
+
+# Tools output
+tools/compare_out/
